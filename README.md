@@ -2,11 +2,9 @@
 
 ## κλίσις
 
-Ancient Greek morphology as open, correctable data.
+Ancient Greek morphology tool.
 
-Klisis turns [Opera Graeca Adnotata](https://github.com/OperaGraecaAdnotata/OGA) into a database you can ask: what can
-this form be, how often is it that, and where? Fixing a mistake changes the data, not the program.
+Klisis turns CoNLL-U (based on the [Opera Graeca Adnotata](https://github.com/OperaGraecaAdnotata/OGA) for now) into a database you can ask questions of: what can
+this form be, how often is it that, and where does it happen?
 
-Part of [Lyceum](https://lyceum.quest). Not built yet; see [docs/design.md](docs/design.md).
-
-The code is MIT licensed. Data built from OGA is CC BY-SA 4.0.
+MIT.
