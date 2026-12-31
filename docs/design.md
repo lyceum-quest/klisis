@@ -52,5 +52,5 @@ language.
 
 ## Licensing
 
-The code is MIT. OGA is CC BY-SA 4.0, so a database built from it is shared under the same license and cites OGA:
+The code is UPL-1.0. OGA is CC BY-SA 4.0, so a database built from it is shared under the same license and cites OGA:
 Giuseppe G. A. Celano, 2024, Opera Graeca Adnotata (v0.2.0), <https://doi.org/10.5281/zenodo.14206061>.
